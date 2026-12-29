@@ -361,3 +361,177 @@ document.addEventListener('DOMContentLoaded', () => {
     form.reset();
   });
 })();
+
+
+// 11. Mobile Footer Accordions
+(function () {
+  const accCols = document.querySelectorAll('[data-footer-acc]');
+  if (!accCols.length) return;
+
+  accCols.forEach((col) => {
+    const btn = col.querySelector('.footer-acc-trigger');
+    const icon = col.querySelector('.footer-acc-icon');
+    if (!btn) return;
+
+    btn.addEventListener('click', () => {
+      if (window.innerWidth > 640) return;
+      const isOpen = col.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(isOpen));
+      if (icon) icon.innerHTML = isOpen ? '&minus;' : '+';
+    });
+  });
+})();
+
+
+// 12. Your Brand Challenge Interactive Cards
+(function () {
+  const cards = document.querySelectorAll('#challengeGrid .challenge-card');
+  if (!cards.length) return;
+
+  cards.forEach((card) => {
+    card.addEventListener('click', () => {
+      cards.forEach((c) => {
+        c.classList.remove('is-selected');
+        c.setAttribute('aria-pressed', 'false');
+        const st = c.querySelector('.challenge-status');
+        if (st) st.textContent = '+';
+      });
+      card.classList.add('is-selected');
+      card.setAttribute('aria-pressed', 'true');
+      const st = card.querySelector('.challenge-status');
+      if (st) st.innerHTML = '&#10003;';
+    });
+  });
+})();
+
+
+// 13. Our Expertise 16-Service Showcase (Text-Only Detail Card on Hover/Click)
+(function () {
+  const btns = document.querySelectorAll('#exp16List .exp16-btn');
+  const titleEl = document.getElementById('exp16PreviewTitle');
+  const descEl = document.getElementById('exp16PreviewDesc');
+  const pointsEl = document.getElementById('exp16PreviewPoints');
+  if (!btns.length) return;
+
+  const servicePoints = {
+    'Brand Strategy': [
+      'Deep competitor and audience positioning audit',
+      'Core brand narrative, tone of voice, and value proposition',
+      'Clear strategic roadmap before any design begins'
+    ],
+    'Social Media': [
+      'Monthly content pillars, Reels hooks, and 4:5 editorial carousels',
+      'Consistent visual grid and caption storytelling that builds trust',
+      'Weekly reach, save, and follower growth optimization'
+    ],
+    'Logo & Identity': [
+      'Primary lockup, monogram, and wordmark suite',
+      '60-30-10 colour system and serif/sans typography pairing',
+      'Complete brand guidelines manual for print and digital'
+    ],
+    'Content Strategy': [
+      'Audience-led content buckets and funnel mapping',
+      'Scripting frameworks for short-form video and carousels',
+      'Data-backed iteration on what drives saves and enquiries'
+    ],
+    'Packaging Design': [
+      '350-400 GSM tactile material, foil, and deboss direction',
+      'Label hierarchy and shelf-ready luxury presence',
+      'Print-ready dielines and vendor production specs'
+    ],
+    'Influencer Marketing': [
+      'Vetted creator shortlisting aligned with your brand aesthetic',
+      'Campaign brief, deliverables, and usage rights management',
+      'Tracking referral traffic, codes, and real conversions'
+    ],
+    'Graphic Design': [
+      'Client pitch decks, lookbooks, and campaign collateral',
+      'Cohesive social templates and ad creative systems',
+      'Crisp editorial layouts with generous negative space'
+    ],
+    'Community Management': [
+      'Timely, on-brand replies across comments and DMs',
+      'Lead qualification workflows that turn DMs into calls',
+      'Monthly sentiment and audience feedback summaries'
+    ],
+    'Product Photography': [
+      'Art-directed lighting, props, and composition tailored to your brand',
+      'High-resolution e-commerce, campaign, and 4:5 social deliverables',
+      'Consistent visual language that builds instant buyer trust'
+    ],
+    'Web Development': [
+      'Fast, mobile-first editorial websites built for conversion',
+      'Clear user journeys with friction-free enquiry forms',
+      'Clean semantic code, SEO structure, and analytics tracking'
+    ],
+    'Video Production': [
+      'Concept scripting, moodboards, and shot-list direction',
+      'Studio or on-location brand films and product showcases',
+      'Multi-aspect edits ready for web, YouTube, and ads'
+    ],
+    'SEO': [
+      'Technical site health, speed, and schema optimization',
+      'High-intent keyword targeting for service and product pages',
+      'Compounding organic traffic and qualified inbound leads'
+    ],
+    'Reels & Editing': [
+      'Scroll-stopping first 3-second hooks and tight pacing',
+      'Sound design, clean typography, and luxury colour grading',
+      'Vertical 9:16 cuts engineered for retention and shares'
+    ],
+    'Meta Ads': [
+      'Full-funnel Facebook and Instagram campaign architecture',
+      'Continuous creative testing to lower cost per lead',
+      'Weekly ROAS, CPA, and conversion tracking reports'
+    ],
+    'Copywriting': [
+      'Conversion-focused website headlines and landing page copy',
+      'Direct-response ad copy and email nurture sequences',
+      'Distinctive brand voice that sounds human and authoritative'
+    ],
+    'Google Ads': [
+      'High-intent Search and Shopping campaigns for ready buyers',
+      'Negative keyword sculpting to eliminate wasted ad spend',
+      'Landing page alignment and conversion tracking setup'
+    ]
+  };
+
+  function activateService(btn) {
+    btns.forEach((b) => b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+    const title = btn.dataset.title || btn.textContent.trim();
+    if (titleEl) titleEl.textContent = title;
+    if (descEl && btn.dataset.desc) descEl.textContent = btn.dataset.desc;
+    if (pointsEl && servicePoints[title]) {
+      pointsEl.innerHTML = servicePoints[title].map((p) => `<li>${p}</li>`).join('');
+    }
+  }
+
+  btns.forEach((btn) => {
+    btn.addEventListener('click', () => activateService(btn));
+    btn.addEventListener('mouseenter', () => activateService(btn));
+  });
+})();
+
+
+// 14. Your Goals Interactive Selector
+(function () {
+  const rows = document.querySelectorAll('#goalsList .goal-row');
+  const titleEl = document.getElementById('goalsCardTitle');
+  const descEl = document.getElementById('goalsCardDesc');
+  const trackEl = document.getElementById('goalsCardTrack');
+  if (!rows.length) return;
+
+  function selectGoal(row) {
+    rows.forEach((r) => r.classList.remove('is-active'));
+    row.classList.add('is-active');
+    if (titleEl && row.dataset.title) titleEl.textContent = row.dataset.title;
+    if (descEl && row.dataset.approach) descEl.textContent = row.dataset.approach;
+    if (trackEl && row.dataset.track) trackEl.textContent = row.dataset.track;
+  }
+
+  rows.forEach((row) => {
+    row.addEventListener('click', () => selectGoal(row));
+    row.addEventListener('mouseenter', () => selectGoal(row));
+  });
+})();

@@ -141,10 +141,10 @@
         float bodyGlow = exp(-max(0.0, -dist) * bodyDepth) * belowMask;
         vec3 folded = occludedBg + bodyTint * bodyGlow;
 
-        // Sharp upper specular champagne-gold crest highlight
+        // Sharp upper specular champagne-gold crest highlight (subtle restrained brightness)
         float rimCore = exp(-pow(abs(dist) / 0.0014, 1.5)) * rimFade;
-        float rimBloom = exp(-abs(dist) / 0.011) * 0.22 * rimFade;
-        return folded + edgeTint * (rimCore * 0.92 + rimBloom);
+        float rimBloom = exp(-abs(dist) / 0.011) * 0.14 * rimFade;
+        return folded + edgeTint * (rimCore * 0.58 + rimBloom);
       }
 
       void main() {
@@ -233,16 +233,9 @@
           vec3(0.055, 0.225, 0.160) * smoothstep(0.44, 0.96, x)
         );
 
-        // 3. Concentrated Warm Light Burst Horizon Pedestal Directly Underneath Globe
-        float hDy = y - uHorizonV;
-        float hDx = (x - 0.5) / max(0.10, uPedestalSpan);
-        float spotCenter = exp(-hDx * hDx * 9.5) * exp(-hDy * hDy * 5200.0);
-        float thinBeam = exp(-hDx * hDx * 1.9) * exp(-hDy * hDy * 54000.0);
-        float warmAura = exp(-hDx * hDx * 2.4) * exp(-hDy * hDy * 850.0);
-
-        col += vec3(0.12, 0.24, 0.18) * warmAura * 0.45;
-        col += vec3(0.92, 0.79, 0.52) * spotCenter * 0.95;
-        col += vec3(1.0, 0.97, 0.90) * (thinBeam * 0.92 + spotCenter * 0.65);
+        // 3. Concentrated Warm Light Burst Horizon Pedestal removed per user request
+        float spotCenter = 0.0;
+        float thinBeam = 0.0;
 
         // 4. Discrete Clean Outer-Space Star Pinpoints matching reference corners
         vec2 starCoords[6];
@@ -262,9 +255,17 @@
           col += vec3(0.99, 0.93, 0.76) * (core + halo) * twinkle;
         }
 
-        gl_FragColor = vec4(col, 1.0);
+        // Transparent sky so .hero-bg-wordmark behind the 3D Earth shows through cleanly
+        float bgAlpha = clamp(
+          max(max(beamProfile * beamVert * 0.65, spotCenter * 0.95 + thinBeam * 0.85),
+              smoothstep(0.36, 0.0, y) * 0.88),
+          0.0,
+          1.0
+        );
+        gl_FragColor = vec4(col, bgAlpha);
       }
     `,
+    transparent: true,
     depthWrite: false,
     depthTest: false
   });
@@ -653,21 +654,21 @@
     const headerRect = siteHeader ? siteHeader.getBoundingClientRect() : null;
     const lockupRect = heroLockup ? heroLockup.getBoundingClientRect() : null;
 
-    const topGapPx = (headerRect ? headerRect.bottom - heroRect.top : 80) + (w < 640 ? 8 : 14);
+    const topGapPx = (headerRect ? headerRect.bottom - heroRect.top : 82) + (w < 640 ? 12 : 22);
     const lockupTopPx = lockupRect ? lockupRect.top - heroRect.top : h * 0.65;
-    const horizonPx = Math.max(topGapPx + 170, lockupTopPx - 12);
+    const horizonPx = Math.max(topGapPx + 170, lockupTopPx - 14);
     const orbitBayH = Math.max(165, horizonPx - topGapPx);
 
-    // Ensure wide 2.04R rings fit cleanly inside mobile & desktop widths without clipping
-    const maxRingHorizPx = w * 0.46;
-    const radiusFromWidth = maxRingHorizPx / 2.02;
-    const radiusFromHeight = orbitBayH * 0.415;
-    const targetRadiusPx = Math.max(72, Math.min(radiusFromWidth, radiusFromHeight));
+    // Ensure wide 2.04R rings fit cleanly inside mobile & desktop widths without touching navbar
+    const maxRingHorizPx = w * 0.48;
+    const radiusFromWidth = maxRingHorizPx / 1.98;
+    const radiusFromHeight = orbitBayH * 0.34;
+    const targetRadiusPx = Math.max(66, Math.min(radiusFromWidth, radiusFromHeight));
 
     const visibleHeightAtZ0 = (earthRadius * h) / targetRadiusPx;
     baseCamZ = visibleHeightAtZ0 / (2.0 * tanHalfFov);
 
-    const globeCenterPx = topGapPx + orbitBayH * 0.48;
+    const globeCenterPx = topGapPx + orbitBayH * 0.52;
     basePlanetY = (0.5 - globeCenterPx / h) * visibleHeightAtZ0;
 
     // Cover frustum behind hero cleanly

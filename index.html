@@ -21,6 +21,15 @@
   <main>
     <!-- HERO SECTION · Celestial 3D Earth Orbit & Editorial Lockup -->
     <section class="hero-editorial" aria-labelledby="hero-title">
+      <!-- Background Editorial Wordmark (Sits Behind 3D Earth) -->
+      <div class="hero-bg-wordmark" aria-hidden="true">
+        <span>KIRDAAR</span>
+        <div class="hero-bg-pillars">
+          <span>CRAFTING</span>
+          <span>IDENTITIES</span>
+        </div>
+      </div>
+
       <!-- Dedicated Full-Hero 3D WebGL Stage (Globe, Orbital Rings, Horizon Flare & Silk Waves) -->
       <div class="hero-earth-stage" id="heroEarthStage" aria-hidden="true">
         <div class="hero-3d-stage" id="hero3dStage"></div>
@@ -87,18 +96,15 @@
 
       <!-- Lower-Center Lockup: Sits Directly Beneath Illuminated Horizon Line -->
       <div class="hero-orbital-lockup" id="heroLockup">
-        <h1 id="hero-title" class="hero-orbital-brand hero-anim hero-anim--1">KIRDAAR</h1>
-        <p class="hero-orbital-tagline hero-anim hero-anim--2">CRAFTING IDENTITIES</p>
+        <h1 id="hero-title" class="sr-only">KIRDAAR — Crafting Identities</h1>
 
-        <div class="hero-orbital-ornament hero-anim hero-anim--3" aria-hidden="true">
-          <span class="ornament-line ornament-line--left"></span>
-          <span class="ornament-star">&#10022;</span>
-          <span class="ornament-line ornament-line--right"></span>
-        </div>
-
-        <p class="hero-orbital-pillars hero-anim hero-anim--4">
-          Strategy &nbsp;&bull;&nbsp; Creativity &nbsp;&bull;&nbsp; Growth
+        <p class="hero-orbital-subcopy hero-anim hero-anim--4">
+          We build brands through design, content, technology and digital marketing.
         </p>
+
+        <div class="hero-orbital-cta-wrap hero-anim hero-anim--5">
+          <a href="#expertise" class="btn-hero-services">Explore Our Services</a>
+        </div>
 
         <a href="#growth-gap" class="hero-scroll-orb hero-anim hero-anim--5" aria-label="Scroll to The Growth Gap section">
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
@@ -108,563 +114,391 @@
       </div>
     </section>
 
-    <!-- THE GROWTH GAP · Diagnostic Cards Section (Warm Alabaster #FAF8F3) -->
-    <section id="growth-gap" class="section-alabaster growth-gap-section" aria-labelledby="growthGapTitle">
-      <div class="growth-gap-container">
-        <div class="growth-gap-eyebrow">
-          <span class="growth-gap-hairline" aria-hidden="true"></span>
-          <span class="growth-gap-eyebrow-text">THE GROWTH GAP</span>
-          <span class="growth-gap-hairline" aria-hidden="true"></span>
+    <!-- YOUR BRAND CHALLENGE · What's Holding Your Brand Back? (Warm Alabaster #FAF8F3) -->
+    <section id="brand-challenge" class="section-alabaster challenge-section" aria-labelledby="challengeTitle">
+      <div class="challenge-container">
+        <div class="challenge-eyebrow">
+          <span class="challenge-hairline" aria-hidden="true"></span>
+          <span class="challenge-eyebrow-text">YOUR BRAND CHALLENGE</span>
+          <span class="challenge-hairline" aria-hidden="true"></span>
         </div>
 
-        <h2 id="growthGapTitle" class="growth-gap-heading">
-          You&rsquo;re Investing in Marketing.<br />
-          <em>But Is Your Business Growing?</em>
+        <h2 id="challengeTitle" class="challenge-heading">
+          What&rsquo;s holding <em>your brand back?</em>
         </h2>
 
-        <p class="growth-gap-subtitle">
-          Find out where you&rsquo;re losing customers and what to test first.
+        <p class="challenge-subtitle">
+          Choose the challenge you want to tackle first.
         </p>
 
-        <div class="growth-gap-grid" id="growthGapGrid">
-          <!-- Card 1 (Active by default) -->
-          <button type="button" class="gap-card is-active" aria-expanded="true">
-            <div class="gap-card-icon" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
-                <path d="M7 9H35L24.5 22.5V29.5L17.5 32.5V22.5L7 9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                <path d="M11.5 14.5H30.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                <path d="M15 19H27" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                <circle cx="21" cy="36.5" r="1.8" fill="currentColor" />
+        <div class="challenge-grid" id="challengeGrid">
+          <button type="button" class="challenge-card is-selected" aria-pressed="true">
+            <span class="challenge-status" aria-hidden="true">&#10003;</span>
+            <div class="challenge-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                <path d="M22 6L30 14L14 30L6 30L6 22L22 6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                <path d="M19 9L27 17" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="15" cy="21" r="1.5" fill="currentColor" />
               </svg>
             </div>
-            <div class="gap-card-body">
-              <h3 class="gap-card-title">Leads, but<br />no sales?</h3>
-              <p class="gap-card-desc">
-                We check lead quality and follow-up to find where deals stall.
-              </p>
-            </div>
-            <span class="gap-card-toggle" aria-hidden="true">&minus;</span>
+            <h3 class="challenge-card-title">Brand Identity</h3>
+            <p class="challenge-card-desc">Our brand looks different on every platform.</p>
           </button>
 
-          <!-- Card 2 -->
-          <button type="button" class="gap-card" aria-expanded="false">
-            <div class="gap-card-icon" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
-                <path d="M7 9V32H35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-                <path d="M12 24.5L18.5 19.5L24 22L32.5 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-                <path d="M28 12.5H32.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-                <circle cx="12" cy="24.5" r="2.2" fill="#FAF8F3" stroke="currentColor" stroke-width="1.5" />
-                <circle cx="18.5" cy="19.5" r="2.2" fill="#FAF8F3" stroke="currentColor" stroke-width="1.5" />
-                <circle cx="24" cy="22" r="2.2" fill="#FAF8F3" stroke="currentColor" stroke-width="1.5" />
+          <button type="button" class="challenge-card" aria-pressed="false">
+            <span class="challenge-status" aria-hidden="true">+</span>
+            <div class="challenge-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                <rect x="6" y="10" width="24" height="18" rx="2.5" stroke="currentColor" stroke-width="1.5" />
+                <path d="M6 15H30" stroke="currentColor" stroke-width="1.5" />
+                <path d="M15.5 19.5L22 22.5L15.5 25.5V19.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
               </svg>
             </div>
-            <div class="gap-card-body">
-              <h3 class="gap-card-title">Rising<br />ad costs?</h3>
-              <p class="gap-card-desc">
-                We audit targeting, creative fatigue, and landing page conversion to lower your CAC.
-              </p>
-            </div>
-            <span class="gap-card-toggle" aria-hidden="true">+</span>
+            <h3 class="challenge-card-title">Social &amp; Content</h3>
+            <p class="challenge-card-desc">We post regularly, but people rarely engage.</p>
           </button>
 
-          <!-- Card 3 -->
-          <button type="button" class="gap-card" aria-expanded="false">
-            <div class="gap-card-icon" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
-                <path d="M10.5 14H31.5L33 33.5H9L10.5 14Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                <path d="M16 14V11.5C16 8.74 18.24 6.5 21 6.5C23.76 6.5 26 8.74 26 11.5V14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                <path d="M24 23.5L33.5 27.5L29 29.5L27 34L24 23.5Z" fill="#FAF8F3" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+          <button type="button" class="challenge-card" aria-pressed="false">
+            <span class="challenge-status" aria-hidden="true">+</span>
+            <div class="challenge-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                <circle cx="16.5" cy="16.5" r="9.5" stroke="currentColor" stroke-width="1.5" />
+                <ellipse cx="16.5" cy="16.5" rx="4.5" ry="9.5" stroke="currentColor" stroke-width="1.3" />
+                <path d="M7.5 16.5H25.5" stroke="currentColor" stroke-width="1.3" />
+                <path d="M23.5 23.5L29.5 29.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
               </svg>
             </div>
-            <div class="gap-card-body">
-              <h3 class="gap-card-title">Traffic, but<br />no orders?</h3>
-              <p class="gap-card-desc">
-                We pinpoint checkout friction, trust gaps, and offer clarity to lift order rate.
-              </p>
-            </div>
-            <span class="gap-card-toggle" aria-hidden="true">+</span>
+            <h3 class="challenge-card-title">Search Visibility</h3>
+            <p class="challenge-card-desc">Customers can&rsquo;t find us on Google.</p>
           </button>
 
-          <!-- Card 4 -->
-          <button type="button" class="gap-card" aria-expanded="false">
-            <div class="gap-card-icon" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
-                <path d="M10 17.5H15.5L26.5 11.5V30.5L15.5 24.5H10V17.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                <path d="M13 24.5L14.8 31.5H18L16.5 24.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-                <path d="M31 15.5L34.5 13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                <path d="M31.5 21H35.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                <path d="M31 26.5L34.5 28.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          <button type="button" class="challenge-card" aria-pressed="false">
+            <span class="challenge-status" aria-hidden="true">+</span>
+            <div class="challenge-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                <rect x="6" y="8" width="24" height="17" rx="2" stroke="currentColor" stroke-width="1.5" />
+                <path d="M6 13H30" stroke="currentColor" stroke-width="1.5" />
+                <path d="M20 19L29 23.5L24.5 25L22.5 29.5L20 19Z" fill="#FAF8F3" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
               </svg>
             </div>
-            <div class="gap-card-body">
-              <h3 class="gap-card-title">Low brand<br />awareness?</h3>
-              <p class="gap-card-desc">
-                We sharpen your positioning and content cadence so the right audience remembers you.
-              </p>
-            </div>
-            <span class="gap-card-toggle" aria-hidden="true">+</span>
+            <h3 class="challenge-card-title">Website &amp; Sales</h3>
+            <p class="challenge-card-desc">People visit our site but leave without buying.</p>
           </button>
         </div>
 
-        <div class="growth-gap-cta-wrap">
-          <a href="#contact" class="btn-growth-gap">Identify My Growth Gaps</a>
+        <div class="challenge-cta-wrap">
+          <a href="#how-we-work" class="btn-challenge">See Our Approach &rarr;</a>
         </div>
       </div>
     </section>
+    <!-- OUR 360 APPROACH · One Brand. One Strategy. Every Possibility. (Obsidian Forest #022019) -->
+    <section id="approach-360" class="section-dark approach-section" aria-labelledby="approachTitle">
+      <div class="approach-container">
+        <div class="approach-grid">
+          <div class="approach-left">
+            <p class="approach-eyebrow">OUR 360&deg; APPROACH</p>
 
-    <!-- YOUR FIRST TEST · Diagnostic Action Plan (Obsidian Forest #022019) -->
-    <section id="first-test" class="section-dark first-test-section" aria-labelledby="firstTestTitle">
-      <div class="first-test-container">
-        <div class="first-test-grid">
-          <div class="first-test-left">
-            <div class="first-test-eyebrow">
-              <span class="first-test-hairline" aria-hidden="true"></span>
-              <span class="first-test-eyebrow-text">YOUR FIRST TEST</span>
-            </div>
-
-            <h2 id="firstTestTitle" class="first-test-heading">
-              Leads, but<br />
-              <em>no sales?</em>
+            <h2 id="approachTitle" class="approach-heading">
+              One Brand.<br />
+              One Strategy.<br />
+              <em>Every Possibility.</em>
             </h2>
 
-            <div class="first-test-funnel" aria-hidden="true">
-              <svg width="260" height="190" viewBox="0 0 260 190" fill="none">
-                <line x1="28" y1="30" x2="94" y2="136" stroke="#8A7348" stroke-width="1.25" />
-                <line x1="232" y1="30" x2="166" y2="136" stroke="#8A7348" stroke-width="1.25" />
-                <ellipse cx="130" cy="30" rx="102" ry="20" stroke="#C9AD74" stroke-width="1.6" />
-                <ellipse cx="130" cy="88" rx="64" ry="13" stroke="#C9AD74" stroke-width="1.5" />
-                <ellipse cx="130" cy="136" rx="36" ry="8" stroke="#C9AD74" stroke-width="1.5" />
-                <circle cx="130" cy="60" r="2.6" fill="#F6F1E7" />
-                <circle cx="130" cy="112" r="2.6" fill="#F6F1E7" />
-                <circle cx="130" cy="158" r="2.2" fill="#F6F1E7" />
-                <circle cx="130" cy="176" r="3.8" fill="#F6F1E7" />
-              </svg>
-            </div>
-          </div>
-
-          <div class="first-test-right">
-            <div class="first-test-steps">
-              <article class="first-test-step">
-                <span class="first-test-num">01</span>
-                <div class="first-test-step-body">
-                  <h3 class="first-test-step-title">Review lost leads</h3>
-                  <p class="first-test-step-desc">
-                    Check why people dropped out. Was it price, timing or a missed call?
-                  </p>
-                </div>
-              </article>
-
-              <article class="first-test-step">
-                <span class="first-test-num">02</span>
-                <div class="first-test-step-body">
-                  <h3 class="first-test-step-title">Test one change</h3>
-                  <p class="first-test-step-desc">
-                    If price is the issue, show the starting price in one ad. Keep the audience and budget the same.
-                  </p>
-                </div>
-              </article>
-
-              <article class="first-test-step">
-                <span class="first-test-num">03</span>
-                <div class="first-test-step-body">
-                  <h3 class="first-test-step-title">Compare sales</h3>
-                  <p class="first-test-step-desc">
-                    Track paying customers and cost per sale for each ad.
-                  </p>
-                </div>
-              </article>
-            </div>
-
-            <div class="first-test-cta-wrap">
-              <a href="#contact" class="btn-first-test">Check My Numbers</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- GROWTH CALCULATOR · Interactive Ad Budget Estimator (Obsidian Forest #022019) -->
-    <section id="growth-calculator" class="section-alabaster calc-section" aria-labelledby="calcTitle">
-      <div class="calc-container">
-        <div class="calc-grid">
-          <div class="calc-left">
-            <div class="calc-eyebrow">
-              <span class="calc-hairline" aria-hidden="true"></span>
-              <span class="calc-eyebrow-text">GROWTH CALCULATOR</span>
-            </div>
-
-            <h2 id="calcTitle" class="calc-heading">
-              What could your<br />
-              <em>ad budget deliver?</em>
-            </h2>
-
-            <p class="calc-subtitle">
-              Adjust the numbers to estimate your monthly sales.
+            <p class="approach-subtitle">
+              We bring strategy, design, content and marketing together to help your brand grow.
             </p>
 
-            <div class="calc-sliders">
-              <div class="calc-field">
-                <div class="calc-label-row">
-                  <label for="calcSpend">Monthly ad spend</label>
-                  <span class="calc-value" id="calcSpendVal">&#8377;30,000</span>
-                </div>
-                <input id="calcSpend" class="calc-range" type="range" min="5000" max="200000" step="5000" value="30000" />
-              </div>
-
-              <div class="calc-field">
-                <div class="calc-label-row">
-                  <label for="calcCpl">Cost per lead</label>
-                  <span class="calc-value" id="calcCplVal">&#8377;300</span>
-                </div>
-                <input id="calcCpl" class="calc-range" type="range" min="50" max="2000" step="50" value="300" />
-              </div>
-
-              <div class="calc-field">
-                <div class="calc-label-row">
-                  <label for="calcRate">Lead-to-sale rate</label>
-                  <span class="calc-value" id="calcRateVal">10%</span>
-                </div>
-                <input id="calcRate" class="calc-range" type="range" min="1" max="50" step="1" value="10" />
-              </div>
+            <div class="approach-cta-wrap">
+              <a href="#top" class="btn-approach">Build My Growth Strategy</a>
             </div>
-
-            <button type="button" class="calc-reset" id="calcReset">Reset example</button>
           </div>
 
-          <div class="calc-card">
-            <div class="calc-card-top">
-              <p class="calc-card-eyebrow">MONTHLY ESTIMATE</p>
-              <div class="calc-big-num" id="calcCustomers">10</div>
-              <p class="calc-big-label">Paying customers</p>
-            </div>
+          <div class="approach-divider" aria-hidden="true">
+            <span class="approach-divider-gold"></span>
+          </div>
 
-            <div class="calc-card-divider" aria-hidden="true"></div>
-
-            <div class="calc-metrics">
-              <div class="calc-metric">
-                <div class="calc-metric-val" id="calcLeads">100</div>
-                <div class="calc-metric-label">Leads</div>
+          <div class="approach-right">
+            <article class="ap-step">
+              <span class="ap-num">01</span>
+              <div class="ap-body">
+                <h3 class="ap-title">Discover</h3>
+                <p class="ap-desc">
+                  We understand your business, customers, competitors and challenges.
+                </p>
               </div>
-              <div class="calc-metric-sep" aria-hidden="true"></div>
-              <div class="calc-metric">
-                <div class="calc-metric-val" id="calcCac">&#8377;3,000</div>
-                <div class="calc-metric-label">Ad spend per customer</div>
+            </article>
+
+            <article class="ap-step">
+              <span class="ap-num">02</span>
+              <div class="ap-body">
+                <h3 class="ap-title">Create</h3>
+                <p class="ap-desc">
+                  We develop your brand identity, creative direction and content strategy.
+                </p>
               </div>
-            </div>
+            </article>
 
-            <p class="calc-disclaimer">Based on your inputs. Actual results may vary.</p>
+            <article class="ap-step">
+              <span class="ap-num">03</span>
+              <div class="ap-body">
+                <h3 class="ap-title">Connect</h3>
+                <p class="ap-desc">
+                  We reach your audience through social media, search, websites and advertising.
+                </p>
+              </div>
+            </article>
 
-            <a href="#contact" class="btn-calc-cta">Get My Growth Plan</a>
+            <article class="ap-step">
+              <span class="ap-num">04</span>
+              <div class="ap-body">
+                <h3 class="ap-title">Grow</h3>
+                <p class="ap-desc">
+                  We measure performance, learn from customer behaviour and improve our strategy.
+                </p>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- OUR EXPERTISE · Interactive 6-Service Accordion (Obsidian Forest #022019) -->
-    <section id="expertise" class="section-dark expertise-section" aria-labelledby="expertiseTitle">
-      <div class="expertise-silk-accent" aria-hidden="true"></div>
-      <div class="expertise-container">
-        <div class="expertise-grid">
-          <div class="expertise-left">
-            <div class="expertise-eyebrow">
-              <span class="expertise-hairline" aria-hidden="true"></span>
-              <span class="expertise-eyebrow-text">OUR EXPERTISE</span>
-            </div>
-
-            <h2 id="expertiseTitle" class="expertise-heading">
-              Different<br />
-              Strategies.<br />
-              One Goal.<br />
-              <em>Your Growth.</em>
+    <!-- OUR EXPERTISE · Interactive 16-Service Showcase (Warm Alabaster #FAF8F3) -->
+    <section id="our-expertise" class="section-alabaster exp16-section" aria-labelledby="exp16Title">
+      <div class="exp16-container">
+        <div class="exp16-grid">
+          <div class="exp16-left">
+            <h2 id="exp16Title" class="exp16-heading">
+              Our <em>expertise.</em>
             </h2>
+            <p class="exp16-sub">Explore our services</p>
 
-            <div class="expertise-cta-wrap">
-              <a href="#contact" class="btn-expertise">Find My Strategy</a>
+            <div class="exp16-list" id="exp16List">
+              <button type="button" class="exp16-btn" data-title="Brand Strategy" data-desc="Positioning, audience clarity, and messaging frameworks built for long-term growth." data-img="assets/stationery-craft.jpg">Brand Strategy</button>
+              <button type="button" class="exp16-btn" data-title="Social Media" data-desc="Consistent editorial feeds and community-driven content calendars across platforms." data-img="assets/material-moodboard.jpg">Social Media</button>
+
+              <button type="button" class="exp16-btn" data-title="Logo &amp; Identity" data-desc="Timeless monograms, typography systems, and complete visual brand guidelines." data-img="assets/stationery-craft.jpg">Logo &amp; Identity</button>
+              <button type="button" class="exp16-btn" data-title="Content Strategy" data-desc="Storytelling pillars, campaign hooks, and monthly content roadmaps that convert." data-img="assets/material-moodboard.jpg">Content Strategy</button>
+
+              <button type="button" class="exp16-btn" data-title="Packaging Design" data-desc="Tactile unboxing experiences, labels, and luxury print specifications." data-img="assets/stationery-craft.jpg">Packaging Design</button>
+              <button type="button" class="exp16-btn" data-title="Influencer Marketing" data-desc="Creator partnerships and seeded campaigns aligned with your brand aesthetic." data-img="assets/material-moodboard.jpg">Influencer Marketing</button>
+
+              <button type="button" class="exp16-btn" data-title="Graphic Design" data-desc="Campaign visuals, pitch decks, print collateral, and high-craft digital assets." data-img="assets/stationery-craft.jpg">Graphic Design</button>
+              <button type="button" class="exp16-btn" data-title="Community Management" data-desc="Active audience engagement, DM workflows, and brand voice consistency." data-img="assets/material-moodboard.jpg">Community Management</button>
+
+              <button type="button" class="exp16-btn is-active" data-title="Product Photography" data-desc="Studio and lifestyle images for your store, campaigns and social feed." data-img="assets/material-moodboard.jpg">Product Photography</button>
+              <button type="button" class="exp16-btn" data-title="Web Development" data-desc="Fast, luxury editorial websites engineered for high conversion and brand trust." data-img="assets/kirdaar-earth-hero.jpg">Web Development</button>
+
+              <button type="button" class="exp16-btn" data-title="Video Production" data-desc="Brand films, product showcases, and high-retention commercial shoots." data-img="assets/material-moodboard.jpg">Video Production</button>
+              <button type="button" class="exp16-btn" data-title="SEO" data-desc="Technical optimization and search authority to bring compounding organic traffic." data-img="assets/kirdaar-earth-hero.jpg">SEO</button>
+
+              <button type="button" class="exp16-btn" data-title="Reels &amp; Editing" data-desc="Short-form vertical storytelling with sharp pacing, sound design, and colour grading." data-img="assets/stationery-craft.jpg">Reels &amp; Editing</button>
+              <button type="button" class="exp16-btn" data-title="Meta Ads" data-desc="Full-funnel Facebook and Instagram ad campaigns optimized for profitable ROAS." data-img="assets/kirdaar-earth-hero.jpg">Meta Ads</button>
+
+              <button type="button" class="exp16-btn" data-title="Copywriting" data-desc="Clear, persuasive brand copy for websites, ads, and product launches." data-img="assets/stationery-craft.jpg">Copywriting</button>
+              <button type="button" class="exp16-btn" data-title="Google Ads" data-desc="High-intent search and shopping campaigns capturing ready-to-buy customers." data-img="assets/kirdaar-earth-hero.jpg">Google Ads</button>
+            </div>
+
+            <div class="exp16-cta-wrap">
+              <a href="#top" class="btn-exp16">Discuss Your Project</a>
             </div>
           </div>
 
-          <div class="expertise-right" id="expertiseList">
-            <div class="exp-item is-open">
-              <button type="button" class="exp-trigger" aria-expanded="true">
-                <span class="exp-num">01</span>
-                <span class="exp-title">Performance Marketing</span>
-                <span class="exp-toggle" aria-hidden="true">&minus;</span>
-              </button>
-              <div class="exp-panel">
-                <p class="exp-desc">
-                  We run Meta and Google Ads and track which campaigns turn enquiries into paying customers.
-                </p>
-                <a href="#contact" class="exp-link">Explore Service</a>
-              </div>
-            </div>
-
-            <div class="exp-item">
-              <button type="button" class="exp-trigger" aria-expanded="false">
-                <span class="exp-num">02</span>
-                <span class="exp-title">Search Engine Optimization</span>
-                <span class="exp-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="exp-panel">
-                <p class="exp-desc">
-                  We fix technical SEO, high-intent landing pages, and content authority to bring compounding organic leads.
-                </p>
-                <a href="#contact" class="exp-link">Explore Service</a>
-              </div>
-            </div>
-
-            <div class="exp-item">
-              <button type="button" class="exp-trigger" aria-expanded="false">
-                <span class="exp-num">03</span>
-                <span class="exp-title">Social Media Marketing</span>
-                <span class="exp-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="exp-panel">
-                <p class="exp-desc">
-                  We build editorial 4:5 carousels and high-retention reels that turn attention into brand trust.
-                </p>
-                <a href="#contact" class="exp-link">Explore Service</a>
-              </div>
-            </div>
-
-            <div class="exp-item">
-              <button type="button" class="exp-trigger" aria-expanded="false">
-                <span class="exp-num">04</span>
-                <span class="exp-title">Website Development</span>
-                <span class="exp-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="exp-panel">
-                <p class="exp-desc">
-                  We craft fast, conversion-focused websites engineered for luxury positioning and effortless lead capture.
-                </p>
-                <a href="#contact" class="exp-link">Explore Service</a>
-              </div>
-            </div>
-
-            <div class="exp-item">
-              <button type="button" class="exp-trigger" aria-expanded="false">
-                <span class="exp-num">05</span>
-                <span class="exp-title">Branding &amp; Identity</span>
-                <span class="exp-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="exp-panel">
-                <p class="exp-desc">
-                  We design cohesive visual systems, typography, and brand guidelines that command quiet authority.
-                </p>
-                <a href="#contact" class="exp-link">Explore Service</a>
-              </div>
-            </div>
-
-            <div class="exp-item">
-              <button type="button" class="exp-trigger" aria-expanded="false">
-                <span class="exp-num">06</span>
-                <span class="exp-title">Creative Production</span>
-                <span class="exp-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="exp-panel">
-                <p class="exp-desc">
-                  We direct brand films, product photography, and ad creatives built to stop the scroll and convert.
-                </p>
-                <a href="#contact" class="exp-link">Explore Service</a>
-              </div>
+          <div class="exp16-right">
+            <div class="exp16-detail-card">
+              <p class="exp16-card-eyebrow">HOW WE HELP YOU GROW</p>
+              <h3 class="exp16-card-title" id="exp16PreviewTitle">Product Photography</h3>
+              <p class="exp16-card-desc" id="exp16PreviewDesc">
+                Studio and lifestyle images for your store, campaigns and social feed.
+              </p>
+              <div class="exp16-card-divider" aria-hidden="true"></div>
+              <ul class="exp16-card-points" id="exp16PreviewPoints">
+                <li>Art-directed lighting, props, and composition tailored to your brand palette</li>
+                <li>High-resolution e-commerce, campaign, and 4:5 social crop deliverables</li>
+                <li>Consistent visual language that builds instant buyer trust</li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- HOW WE WORK · Editorial Split & 4-Step Timeline (Warm Alabaster #FAF8F3) -->
-    <section id="how-we-work" class="section-alabaster how-work-section" aria-labelledby="howWorkTitle">
-      <div class="how-work-split">
-        <div class="how-work-media">
-          <img
-            src="assets/stationery-craft.jpg"
-            alt="Kirdaar luxury forest-green folio, cotton campaign plan, and antique brass pen"
-            loading="lazy"
-          />
+    <!-- CONCEPT REELS · 4-Column Stories in Motion (Obsidian Forest #022019) -->
+    <section id="concept-reels" class="section-dark reels4-section" aria-labelledby="reels4Title">
+      <div class="reels4-container">
+        <div class="reels4-head">
+          <div>
+            <p class="reels4-eyebrow">CONCEPT REELS</p>
+            <h2 id="reels4Title" class="reels4-heading">Stories in <em>Motion.</em></h2>
+          </div>
+          <p class="reels4-note">Select a Reel to preview the concept.</p>
         </div>
 
-        <div class="how-work-content">
-          <div class="how-work-eyebrow">
-            <span class="how-work-hairline" aria-hidden="true"></span>
-            <span class="how-work-eyebrow-text">HOW WE WORK</span>
+        <div class="reels4-grid">
+          <article class="reels4-card">
+            <div class="reels4-media">
+              <img src="assets/material-moodboard.jpg" alt="Café concept reel" loading="lazy" />
+              <span class="reels4-play" aria-hidden="true">&#9654;</span>
+            </div>
+            <h3 class="reels4-label">Caf&eacute;</h3>
+          </article>
+
+          <article class="reels4-card">
+            <div class="reels4-media">
+              <img src="assets/stationery-craft.jpg" alt="Fashion concept reel" loading="lazy" />
+              <span class="reels4-play" aria-hidden="true">&#9654;</span>
+            </div>
+            <h3 class="reels4-label">Fashion</h3>
+          </article>
+
+          <article class="reels4-card">
+            <div class="reels4-media">
+              <img src="assets/material-moodboard.jpg" alt="Skincare concept reel" loading="lazy" />
+              <span class="reels4-play" aria-hidden="true">&#9654;</span>
+            </div>
+            <h3 class="reels4-label">Skincare</h3>
+          </article>
+
+          <article class="reels4-card">
+            <div class="reels4-media">
+              <img src="assets/stationery-craft.jpg" alt="Interiors concept reel" loading="lazy" />
+              <span class="reels4-play" aria-hidden="true">&#9654;</span>
+            </div>
+            <h3 class="reels4-label">Interiors</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- YOUR GOALS · What Do You Want to Achieve? (Warm Alabaster #FAF8F3) -->
+    <section id="your-goals" class="section-alabaster goals-section" aria-labelledby="goalsTitle">
+      <div class="goals-container">
+        <p class="goals-eyebrow">YOUR GOALS</p>
+        <h2 id="goalsTitle" class="goals-heading">What do you want to <em>achieve?</em></h2>
+
+        <div class="goals-grid">
+          <div class="goals-list" id="goalsList">
+            <button type="button" class="goal-row" data-title="Build brand recognition" data-approach="We craft a cohesive visual identity, brand voice, and editorial presence so your audience remembers you instantly." data-track="Brand recall, direct search volume, and engagement quality">
+              <span class="goal-num">01</span>
+              <span class="goal-label">Build brand recognition</span>
+              <span class="goal-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="goal-row" data-title="Grow my audience" data-approach="We pair high-retention Reels, editorial carousels, and creator partnerships to reach new, relevant followers consistently." data-track="Reach, follower growth rate, and content saves">
+              <span class="goal-num">02</span>
+              <span class="goal-label">Grow my audience</span>
+              <span class="goal-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="goal-row is-active" data-title="Get more enquiries" data-approach="We use SEO, social content and ads to bring the right people to a page where they can call or message you." data-track="Qualified enquiries and cost per lead">
+              <span class="goal-num">03</span>
+              <span class="goal-label">Get more enquiries</span>
+              <span class="goal-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="goal-row" data-title="Increase online sales" data-approach="We optimize your product pages, ad creatives, and retargeting funnels to turn visitors into repeat buyers." data-track="Conversion rate, ROAS, and cost per acquisition">
+              <span class="goal-num">04</span>
+              <span class="goal-label">Increase online sales</span>
+              <span class="goal-arrow" aria-hidden="true">&rarr;</span>
+            </button>
           </div>
 
-          <h2 id="howWorkTitle" class="how-work-heading">
-            From the first call<br />
-            <em>to the first campaign.</em>
-          </h2>
+          <div class="goals-card">
+            <p class="goals-card-eyebrow">OUR APPROACH</p>
+            <h3 class="goals-card-title" id="goalsCardTitle">Get more enquiries</h3>
+            <p class="goals-card-desc" id="goalsCardDesc">
+              We use SEO, social content and ads to bring the right people to a page where they can call or message you.
+            </p>
 
-          <div class="how-work-timeline">
-            <article class="hw-step">
-              <div class="hw-num-col">
-                <span class="hw-num">01</span>
-                <span class="hw-line" aria-hidden="true"></span>
-              </div>
-              <div class="hw-body">
-                <h3 class="hw-title">Define the goal</h3>
-                <p class="hw-desc">
-                  We agree on the customer you want, your budget and what counts as a sale.
-                </p>
-              </div>
-            </article>
+            <div class="goals-card-divider" aria-hidden="true"></div>
 
-            <article class="hw-step">
-              <div class="hw-num-col">
-                <span class="hw-num">02</span>
-                <span class="hw-line" aria-hidden="true"></span>
-              </div>
-              <div class="hw-body">
-                <h3 class="hw-title">Build the plan</h3>
-                <p class="hw-desc">
-                  You review the channels, ad ideas and budget split before we spend.
-                </p>
-              </div>
-            </article>
-
-            <article class="hw-step">
-              <div class="hw-num-col">
-                <span class="hw-num">03</span>
-                <span class="hw-line" aria-hidden="true"></span>
-              </div>
-              <div class="hw-body">
-                <h3 class="hw-title">Launch and track</h3>
-                <p class="hw-desc">
-                  We test the enquiry form and sales tracking, then launch your ads.
-                </p>
-              </div>
-            </article>
-
-            <article class="hw-step hw-step--last">
-              <div class="hw-num-col">
-                <span class="hw-num">04</span>
-              </div>
-              <div class="hw-body">
-                <h3 class="hw-title">Review and refine</h3>
-                <p class="hw-desc">
-                  Each week, we show you what sold, what we paused and what we&rsquo;ll test next.
-                </p>
-              </div>
-            </article>
-          </div>
-
-          <div class="how-work-cta-wrap">
-            <a href="#contact" class="btn-how-work">Book a Strategy Call</a>
+            <p class="goals-card-eyebrow">WHAT WE TRACK</p>
+            <p class="goals-card-track" id="goalsCardTrack">Qualified enquiries and cost per lead</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CONCEPT REELS · Stories in Motion Carousel (Obsidian Forest #022019) -->
-    <section id="concept-reels" class="section-dark reels-section" aria-labelledby="reelsTitle">
-      <div class="reels-container">
-        <div class="reels-eyebrow">
-          <span class="reels-hairline" aria-hidden="true"></span>
-          <span class="reels-eyebrow-text">CONCEPT REELS</span>
-          <span class="reels-hairline" aria-hidden="true"></span>
-        </div>
-
-        <h2 id="reelsTitle" class="reels-heading">
-          Stories in <em>Motion.</em>
-        </h2>
-
-        <div class="reels-stage" id="reelsStage">
-          <button type="button" class="reel-card" data-reel-index="0">
-            <img src="assets/material-moodboard.jpg" alt="Café concept reel" loading="lazy" />
-            <div class="reel-scrim" aria-hidden="true"></div>
-            <span class="reel-badge" aria-hidden="true">&#9654;</span>
-            <span class="reel-play" aria-hidden="true"><span>&#9654;</span></span>
-            <span class="reel-label">Caf&eacute;</span>
-          </button>
-
-          <button type="button" class="reel-card" data-reel-index="1">
-            <img src="assets/stationery-craft.jpg" alt="Fashion concept reel" loading="lazy" />
-            <div class="reel-scrim" aria-hidden="true"></div>
-            <span class="reel-badge" aria-hidden="true">&#9654;</span>
-            <span class="reel-play" aria-hidden="true"><span>&#9654;</span></span>
-            <span class="reel-label">Fashion</span>
-          </button>
-
-          <button type="button" class="reel-card is-center" data-reel-index="2">
-            <img src="assets/material-moodboard.jpg" alt="Fragrance concept reel" loading="lazy" />
-            <div class="reel-scrim" aria-hidden="true"></div>
-            <span class="reel-badge" aria-hidden="true">&#9654;</span>
-            <span class="reel-play" aria-hidden="true"><span>&#9654;</span></span>
-            <span class="reel-label">Fragrance</span>
-          </button>
-
-          <button type="button" class="reel-card" data-reel-index="3">
-            <img src="assets/stationery-craft.jpg" alt="Interiors concept reel" loading="lazy" />
-            <div class="reel-scrim" aria-hidden="true"></div>
-            <span class="reel-badge" aria-hidden="true">&#9654;</span>
-            <span class="reel-play" aria-hidden="true"><span>&#9654;</span></span>
-            <span class="reel-label">Interiors</span>
-          </button>
-
-          <button type="button" class="reel-card" data-reel-index="4">
-            <img src="assets/kirdaar-earth-hero.jpg" alt="Skincare concept reel" loading="lazy" />
-            <div class="reel-scrim" aria-hidden="true"></div>
-            <span class="reel-badge" aria-hidden="true">&#9654;</span>
-            <span class="reel-play" aria-hidden="true"><span>&#9654;</span></span>
-            <span class="reel-label">Skincare</span>
-          </button>
-        </div>
-
-        <div class="reels-controls">
-          <button type="button" class="reels-nav-btn" id="reelsPrev" aria-label="Previous reel">&lsaquo;</button>
-          <div class="reels-progress-track" aria-hidden="true">
-            <div class="reels-progress-fill" id="reelsProgress"></div>
+    <!-- HOW WE WORK · From First Call to Launch (Obsidian Forest #022019) -->
+    <section id="how-we-work" class="section-dark launch-section" aria-labelledby="launchTitle">
+      <div class="launch-container">
+        <div class="launch-grid">
+          <div class="launch-left">
+            <p class="launch-eyebrow">HOW WE WORK</p>
+            <h2 id="launchTitle" class="launch-heading">
+              From first call<br />
+              <em>to launch.</em>
+            </h2>
+            <div class="launch-media">
+              <img src="assets/stationery-craft.jpg" alt="Kirdaar strategy brief and design sketches" loading="lazy" />
+            </div>
           </div>
-          <button type="button" class="reels-nav-btn" id="reelsNext" aria-label="Next reel">&rsaquo;</button>
+
+          <div class="launch-right">
+            <div class="launch-steps">
+              <article class="launch-step">
+                <span class="launch-num">01</span>
+                <div>
+                  <h3 class="launch-step-title">Set the brief</h3>
+                  <p class="launch-step-desc">We agree on your audience, goals and budget.</p>
+                </div>
+              </article>
+
+              <article class="launch-step">
+                <span class="launch-num">02</span>
+                <div>
+                  <h3 class="launch-step-title">Map out the plan</h3>
+                  <p class="launch-step-desc">You get a channel strategy, timeline and clear measures of success.</p>
+                </div>
+              </article>
+
+              <article class="launch-step">
+                <span class="launch-num">03</span>
+                <div>
+                  <h3 class="launch-step-title">Create and review</h3>
+                  <p class="launch-step-desc">You review the designs, content and website before anything goes live.</p>
+                </div>
+              </article>
+
+              <article class="launch-step launch-step--last">
+                <span class="launch-num">04</span>
+                <div>
+                  <h3 class="launch-step-title">Launch and improve</h3>
+                  <p class="launch-step-desc">We share what worked, what changed and what we&rsquo;ll test next.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="launch-cta-wrap">
+              <a href="#top" class="btn-launch">Book a call &#8599;</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- FREQUENTLY ASKED · Before We Begin (Warm Alabaster #FAF8F3) -->
+    <!-- FAQ · Before We Begin (Warm Alabaster #FAF8F3) -->
     <section id="faq" class="section-alabaster faq-section" aria-labelledby="faqTitle">
-      <div class="faq-silk-accent" aria-hidden="true"></div>
       <div class="faq-container">
         <div class="faq-grid">
           <div class="faq-left">
-            <div class="faq-eyebrow">
-              <span class="faq-hairline" aria-hidden="true"></span>
-              <span class="faq-eyebrow-text">FREQUENTLY ASKED</span>
-            </div>
-
+            <p class="goals-eyebrow">FAQ</p>
             <h2 id="faqTitle" class="faq-heading">
               Before we<br />
               <em>begin.</em>
             </h2>
-
-            <p class="faq-subtitle">
-              Have a question about your business?
-            </p>
-
-            <div class="faq-cta-wrap">
-              <a href="#contact" class="btn-faq">Talk to Kirdaar</a>
-            </div>
+            <p class="faq-subtitle">Have a different question?</p>
+            <a href="#top" class="faq-talk-link">Talk to us &#8599;</a>
           </div>
 
           <div class="faq-right" id="faqList">
             <div class="faq-item is-open">
               <button type="button" class="faq-trigger" aria-expanded="true">
-                <span class="faq-q">Should I start with organic social or paid ads?</span>
+                <span class="faq-q">Which services should I start with?</span>
                 <span class="faq-toggle" aria-hidden="true">&minus;</span>
               </button>
               <div class="faq-panel">
                 <p class="faq-a">
-                  If customers need to see your work before they buy, start with Reels and posts. If you already have a proven offer and can track sales, test it with a small ad budget.
-                </p>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button type="button" class="faq-trigger" aria-expanded="false">
-                <span class="faq-q">Do you plan, shoot and edit Reels?</span>
-                <span class="faq-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-panel">
-                <p class="faq-a">
-                  Yes. We handle concept scripting, shot direction, editing, pacing, and colour grading aligned to your brand identity.
+                  We start with your goal. If people can&rsquo;t find you, we may suggest SEO or social content. If visitors leave without enquiring, we&rsquo;ll look at your website first.
                 </p>
               </div>
             </div>
@@ -676,19 +510,19 @@
               </button>
               <div class="faq-panel">
                 <p class="faq-a">
-                  Yes. You can start with a single priority—whether brand identity, performance ads, or website design—and expand later.
+                  Yes. You can start with a single priority&mdash;such as brand identity, SEO, or performance ads&mdash;and add more services as you grow.
                 </p>
               </div>
             </div>
 
             <div class="faq-item">
               <button type="button" class="faq-trigger" aria-expanded="false">
-                <span class="faq-q">Is ad spend included in your fee?</span>
+                <span class="faq-q">How do you price a project?</span>
                 <span class="faq-toggle" aria-hidden="true">+</span>
               </button>
               <div class="faq-panel">
                 <p class="faq-a">
-                  No. Ad spend is paid directly to Meta or Google from your own ad account so you retain 100% ownership and transparency.
+                  We share a clear, fixed-scope proposal after our discovery call based on your deliverables, timeline, and monthly campaign goals.
                 </p>
               </div>
             </div>
@@ -700,7 +534,19 @@
               </button>
               <div class="faq-panel">
                 <p class="faq-a">
-                  Paid ad tests show initial cost-per-lead signals within 7–14 days; SEO and organic brand authority compound over 60–90 days.
+                  Paid ad tests show initial lead signals within 7&ndash;14 days, while SEO and organic brand authority compound over 60&ndash;90 days.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-q">Will I review content before it goes live?</span>
+                <span class="faq-toggle" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p class="faq-a">
+                  Always. Nothing is published without your sign-off on designs, copy, and campaign creatives.
                 </p>
               </div>
             </div>
@@ -712,7 +558,7 @@
               </button>
               <div class="faq-panel">
                 <p class="faq-a">
-                  You receive weekly plain-English reports showing leads, paying customers, cost per sale, and what we are testing next.
+                  We send weekly plain-English updates showing what sold, what we paused, and what we&rsquo;ll test next.
                 </p>
               </div>
             </div>
@@ -723,31 +569,20 @@
 
     <!-- GET IN TOUCH · Let's Talk About Your Brand (Obsidian Forest #022019) -->
     <section id="get-in-touch" class="section-dark touch-section" aria-labelledby="touchTitle">
-      <div class="touch-silk-accent" aria-hidden="true"></div>
       <div class="touch-container">
         <div class="touch-grid">
           <div class="touch-left">
-            <div class="touch-eyebrow">
-              <span class="touch-hairline" aria-hidden="true"></span>
-              <span class="touch-eyebrow-text">GET IN TOUCH</span>
-            </div>
-
+            <p class="launch-eyebrow">GET IN TOUCH</p>
             <h2 id="touchTitle" class="touch-heading">
               Let&rsquo;s talk about<br />
               <em>your brand.</em>
             </h2>
-
             <p class="touch-subtitle">
               Tell us what you want to achieve.<br />
-              We&rsquo;ll help you choose where to start.
+              We&rsquo;ll help you decide where to start.
             </p>
-
             <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="touch-whatsapp">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M20 11.5A8.5 8.5 0 0 1 7.6 19.1L4 20l.9-3.5A8.5 8.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                <path d="M9.5 9.2c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c.6 1 1.4 1.8 2.4 2.4l.5-.4c.2-.1.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.6.3-1.8.3-3.4-.5-1.6-.8-3.1-2.3-3.9-3.9-.8-1.6-.8-2.8-.5-3.4Z" fill="currentColor" />
-              </svg>
-              <span>Chat on WhatsApp</span>
+              <span>Chat on WhatsApp &#8599;</span>
             </a>
           </div>
 
@@ -757,47 +592,38 @@
                 <input id="touchName" type="text" placeholder="Your name" required />
               </div>
               <div class="touch-field">
-                <input id="touchBiz" type="text" placeholder="Business name" required />
-              </div>
-            </div>
-
-            <div class="touch-row-2">
-              <div class="touch-field">
-                <input id="touchPhone" type="tel" placeholder="Phone number" required />
-              </div>
-              <div class="touch-field">
-                <input id="touchEmail" type="email" placeholder="Email (optional)" />
+                <input id="touchBiz" type="text" placeholder="Brand name" required />
               </div>
             </div>
 
             <div class="touch-field">
-              <select id="touchService" aria-label="Service you need">
-                <option value="" disabled selected>Service you need</option>
-                <option value="Performance Marketing">Performance Marketing</option>
-                <option value="Search Engine Optimization">Search Engine Optimization</option>
-                <option value="Social Media Marketing">Social Media Marketing</option>
-                <option value="Website Development">Website Development</option>
-                <option value="Branding & Identity">Branding &amp; Identity</option>
-                <option value="Creative Production">Creative Production</option>
+              <input id="touchPhone" type="text" placeholder="Email or phone number" required />
+            </div>
+
+            <div class="touch-field">
+              <select id="touchService" aria-label="What do you need help with?">
+                <option value="" disabled selected>What do you need help with?</option>
+                <option value="Brand Identity">Brand Identity</option>
+                <option value="Social & Content">Social &amp; Content</option>
+                <option value="Search Visibility (SEO)">Search Visibility (SEO)</option>
+                <option value="Website & Sales">Website &amp; Sales</option>
+                <option value="Performance Ads">Performance Ads</option>
               </select>
             </div>
 
-            <div class="touch-field touch-field--goal">
-              <label for="touchGoal" class="touch-goal-label">What&rsquo;s your main goal?</label>
-              <input id="touchGoal" type="text" placeholder="More enquiries, online sales or brand awareness..." />
+            <div class="touch-field">
+              <input id="touchGoal" type="text" placeholder="Tell us about your goals" />
             </div>
 
-            <label class="touch-consent">
-              <input type="checkbox" id="touchConsent" required />
-              <span>I agree to be contacted about my enquiry.</span>
-            </label>
-
-            <button type="submit" class="btn-touch-submit">Request a Call</button>
+            <div class="launch-cta-wrap">
+              <button type="submit" class="btn-launch">Send enquiry &#8599;</button>
+            </div>
             <p class="touch-feedback" id="touchFeedback" aria-live="polite"></p>
           </form>
         </div>
       </div>
     </section>
+
   </main>
 
   <!-- Luxury Editorial 4-Column Footer -->
@@ -814,8 +640,11 @@
           <span class="footer-brand-tag">CRAFTING IDENTITIES</span>
         </div>
 
-        <div class="footer-col">
-          <h3 class="footer-col-title">EXPLORE</h3>
+        <div class="footer-col footer-col--accordion" data-footer-acc>
+          <button type="button" class="footer-acc-trigger" aria-expanded="false">
+            <span class="footer-col-title">EXPLORE</span>
+            <span class="footer-acc-icon" aria-hidden="true">+</span>
+          </button>
           <ul class="footer-list">
             <li><a href="#top">Home</a></li>
             <li><a href="#growth-gap">Our Approach</a></li>
@@ -826,8 +655,11 @@
           </ul>
         </div>
 
-        <div class="footer-col">
-          <h3 class="footer-col-title">SERVICES</h3>
+        <div class="footer-col footer-col--accordion is-open" data-footer-acc>
+          <button type="button" class="footer-acc-trigger" aria-expanded="true">
+            <span class="footer-col-title">SERVICES</span>
+            <span class="footer-acc-icon" aria-hidden="true">&minus;</span>
+          </button>
           <ul class="footer-list">
             <li><a href="#expertise">Performance Marketing</a></li>
             <li><a href="#expertise">Search Engine Optimization</a></li>
@@ -838,13 +670,16 @@
           </ul>
         </div>
 
-        <div class="footer-col">
-          <h3 class="footer-col-title">CONNECT</h3>
-          <ul class="footer-list">
-            <li><a href="#get-in-touch">Contact Us</a></li>
+        <div class="footer-col footer-col--connect">
+          <div class="footer-connect-head">
+            <h3 class="footer-col-title">CONNECT</h3>
+            <a href="#get-in-touch" class="footer-connect-contact">Contact Us</a>
+          </div>
+          <ul class="footer-list footer-connect-list">
+            <li class="footer-desktop-contact"><a href="#get-in-touch">Contact Us</a></li>
             <li>
               <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="footer-social-link">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M20 11.5A8.5 8.5 0 0 1 7.6 19.1L4 20l.9-3.5A8.5 8.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
                 </svg>
                 <span>WhatsApp</span>
@@ -852,7 +687,7 @@
             </li>
             <li>
               <a href="#get-in-touch" class="footer-social-link">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <rect x="4" y="4" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.6" />
                   <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.6" />
                 </svg>
@@ -861,7 +696,7 @@
             </li>
             <li>
               <a href="#get-in-touch" class="footer-social-link">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.6" />
                   <path d="M8 11v5M8 8v.5M12 16v-5c0-1.1.9-2 2-2s2 .9 2 2v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
                 </svg>
