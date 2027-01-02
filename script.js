@@ -186,7 +186,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const max = Number(input.max);
     const val = Number(input.value);
     const pct = ((val - min) / (max - min)) * 100;
-    input.style.background = `linear-gradient(to right, #022019 0%, #022019 ${pct}%, rgba(2, 32, 25, 0.22) ${pct}%, rgba(2, 32, 25, 0.22) 100%)`;
+    const isDark = document.getElementById('growth-calculator')?.classList.contains('calc-section--dark');
+    const fill = isDark ? '#C9AD74' : '#022019';
+    const track = isDark ? 'rgba(246, 241, 231, 0.22)' : 'rgba(2, 32, 25, 0.22)';
+    input.style.background = `linear-gradient(to right, ${fill} 0%, ${fill} ${pct}%, ${track} ${pct}%, ${track} 100%)`;
   }
 
   function updateCalc() {

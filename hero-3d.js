@@ -156,10 +156,10 @@
         float rad = length(vec2((x - 0.5) * uAspect, (y - 0.45)));
         vec3 col = mix(vec3(0.009, 0.056, 0.042), vec3(0.003, 0.024, 0.018), smoothstep(0.15, 1.15, rad));
 
-        // Ambient emerald radial aura behind globe responding smoothly to pointer
+        // Bigger ambient emerald radial aura behind globe
         vec2 gPos = vec2(0.5 + uPointer.x * 0.045, uGlobeCenterV - uPointer.y * 0.03);
         vec2 gd = vec2((x - gPos.x) * uAspect, y - gPos.y);
-        col += vec3(0.016, 0.115, 0.085) * exp(-dot(gd, gd) * 4.2);
+        col += vec3(0.024, 0.165, 0.120) * exp(-dot(gd, gd) * 2.4);
 
         // Soft vertical jade studio spotlight descending top-center behind header onto globe top
         float dxBeam = (x - 0.5 - uPointer.x * 0.025) * uAspect;
@@ -654,7 +654,7 @@
     const headerRect = siteHeader ? siteHeader.getBoundingClientRect() : null;
     const lockupRect = heroLockup ? heroLockup.getBoundingClientRect() : null;
 
-    const topGapPx = (headerRect ? headerRect.bottom - heroRect.top : 82) + (w < 640 ? 12 : 22);
+    const topGapPx = (headerRect ? headerRect.bottom - heroRect.top : 82) + (w < 640 ? 64 : 96);
     const lockupTopPx = lockupRect ? lockupRect.top - heroRect.top : h * 0.65;
     const horizonPx = Math.max(topGapPx + 170, lockupTopPx - 14);
     const orbitBayH = Math.max(165, horizonPx - topGapPx);
@@ -662,13 +662,13 @@
     // Ensure wide 2.04R rings fit cleanly inside mobile & desktop widths without touching navbar
     const maxRingHorizPx = w * 0.48;
     const radiusFromWidth = maxRingHorizPx / 1.98;
-    const radiusFromHeight = orbitBayH * 0.34;
-    const targetRadiusPx = Math.max(66, Math.min(radiusFromWidth, radiusFromHeight));
+    const radiusFromHeight = orbitBayH * 0.40;
+    const targetRadiusPx = Math.max(74, Math.min(radiusFromWidth, radiusFromHeight) * 1.06);
 
     const visibleHeightAtZ0 = (earthRadius * h) / targetRadiusPx;
     baseCamZ = visibleHeightAtZ0 / (2.0 * tanHalfFov);
 
-    const globeCenterPx = topGapPx + orbitBayH * 0.52;
+    const globeCenterPx = topGapPx + orbitBayH * 0.54;
     basePlanetY = (0.5 - globeCenterPx / h) * visibleHeightAtZ0;
 
     // Cover frustum behind hero cleanly
@@ -810,7 +810,7 @@
     totalTime += dt;
 
     if (!prefersReducedMotion) {
-      const spin = dt * 0.015;
+      const spin = dt * 0.045;
       earthMesh.rotation.y += spin;
       cloudsMesh.rotation.y += spin * 1.45;
       orbitDust.rotation.y += dt * 0.022;

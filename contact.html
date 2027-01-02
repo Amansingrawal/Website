@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — KIRDAAR | Crafting Identities</title>
+  <meta name="description" content="Tell us about your business and what you'd like to achieve. We'll help you choose where to start." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23022019'/%3E%3Crect x='14' y='14' width='36' height='36' fill='none' stroke='%23F6F1E7' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' fill='%23F6F1E7'%3EK%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top" class="contact-page">
+
+  <!-- EXACT SAME HOMEPAGE NAVBAR -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand-lockup-bar" aria-label="Kirdaar Home">
+        <span class="bar-monogram-box" aria-hidden="true">
+          <span class="bar-monogram-k">K</span>
+        </span>
+        <span class="bar-brand-stack">
+          <span class="bar-wordmark">KIRDAAR</span>
+          <span class="bar-tagline">CRAFTING IDENTITIES</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Our Work</a>
+        <a href="contact.html" class="is-active">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="contact.html" class="nav-cta">
+          <span>Let&rsquo;s Grow</span>
+          <span class="nav-cta-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Our Work</a>
+      <a href="contact.html" class="is-active">Contact</a>
+      <a href="contact.html" class="mobile-cta">Let&rsquo;s Grow &rarr;</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         CONTACT HERO: GET IN TOUCH (DARK)
+         ========================================== -->
+    <section id="get-in-touch" class="section-dark contact-split-section" style="padding-top: clamp(6.5rem, 11vw, 8.5rem); min-height: 92svh;">
+      <div class="contact-split-container">
+        <div class="contact-split-grid">
+          <div class="contact-split-left">
+            <span class="contact-split-eyebrow">GET IN TOUCH</span>
+            <h1 class="contact-split-heading">
+              Let&rsquo;s talk about<br><em>your brand.</em>
+            </h1>
+            <p class="contact-split-copy">
+              Tell us about your business and what you&rsquo;d like to achieve. We&rsquo;ll help you choose where to start.
+            </p>
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="contact-split-wa">
+              Chat on WhatsApp &#8599;
+            </a>
+          </div>
+
+          <div class="contact-split-right">
+            <form class="contact-split-form" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('.contact-split-submit').textContent = 'Enquiry sent \u2713';">
+              <div class="contact-field">
+                <label for="contactPageName">Your name</label>
+                <input type="text" id="contactPageName" name="name" required />
+              </div>
+
+              <div class="contact-field">
+                <label for="contactPageInfo">Email or phone number</label>
+                <input type="text" id="contactPageInfo" name="contact" required />
+              </div>
+
+              <div class="contact-field">
+                <label for="contactPageService">What do you need help with?</label>
+                <select id="contactPageService" name="service">
+                  <option value="not-sure">Not sure yet</option>
+                  <option value="brand">Brand Strategy &amp; Design</option>
+                  <option value="social">Social Media &amp; Reels</option>
+                  <option value="ads">SEO &amp; Paid Advertising</option>
+                  <option value="web">Websites &amp; E-commerce</option>
+                  <option value="retention">Email &amp; WhatsApp</option>
+                </select>
+              </div>
+
+              <div class="contact-field">
+                <label for="contactPageGoal">What&rsquo;s your goal?</label>
+                <textarea id="contactPageGoal" name="goal" rows="2"></textarea>
+              </div>
+
+              <button type="submit" class="contact-split-submit">Send enquiry &#8599;</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Editorial Footer -->
+  <footer class="site-footer section-alabaster kirdaar-footer">
+    <div class="footer-container">
+      <div class="footer-rule" aria-hidden="true"></div>
+
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="footer-monogram-box" aria-hidden="true">
+            <span>K</span>
+          </div>
+          <span class="footer-brand-name">KIRDAAR</span>
+          <span class="footer-brand-tag">CRAFTING IDENTITIES</span>
+        </div>
+
+        <div class="footer-col footer-col--accordion" data-footer-acc>
+          <button type="button" class="footer-acc-trigger" aria-expanded="false">
+            <span class="footer-col-title">EXPLORE</span>
+            <span class="footer-acc-icon" aria-hidden="true">+</span>
+          </button>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="work.html">Our Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--accordion is-open" data-footer-acc>
+          <button type="button" class="footer-acc-trigger" aria-expanded="true">
+            <span class="footer-col-title">SERVICES</span>
+            <span class="footer-acc-icon" aria-hidden="true">&minus;</span>
+          </button>
+          <ul class="footer-list">
+            <li><a href="services.html">Performance Marketing</a></li>
+            <li><a href="services.html">Search Engine Optimization</a></li>
+            <li><a href="services.html">Social Media Marketing</a></li>
+            <li><a href="services.html">Website Development</a></li>
+            <li><a href="services.html">Branding &amp; Identity</a></li>
+            <li><a href="services.html">Creative Production</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--connect">
+          <div class="footer-connect-head">
+            <h3 class="footer-col-title">CONNECT</h3>
+            <a href="contact.html" class="footer-connect-contact">Contact Us</a>
+          </div>
+          <ul class="footer-list footer-connect-list">
+            <li class="footer-desktop-contact"><a href="contact.html">Contact Us</a></li>
+            <li>
+              <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="footer-social-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 11.5A8.5 8.5 0 0 1 7.6 19.1L4 20l.9-3.5A8.5 8.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </li>
+            <li>
+              <a href="contact.html" class="footer-social-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.6" />
+                  <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+            </li>
+            <li>
+              <a href="contact.html" class="footer-social-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M8 11v5M8 8v.5M12 16v-5c0-1.1.9-2 2-2s2 .9 2 2v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-rule" aria-hidden="true"></div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kirdaar. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="contact.html">Privacy Policy</a>
+          <a href="contact.html">Terms &amp; Conditions</a>
+        </div>
+        <a href="#top" class="footer-back-top">Back to top &#8963;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

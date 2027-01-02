@@ -21,13 +21,11 @@
   <main>
     <!-- HERO SECTION · Celestial 3D Earth Orbit & Editorial Lockup -->
     <section class="hero-editorial" aria-labelledby="hero-title">
-      <!-- Background Editorial Wordmark (Sits Behind 3D Earth) -->
+      <!-- Background Editorial Wordmark (Sits Clearly Above 3D Earth) -->
       <div class="hero-bg-wordmark" aria-hidden="true">
         <span>KIRDAAR</span>
-        <div class="hero-bg-pillars">
-          <span>CRAFTING</span>
-          <span>IDENTITIES</span>
-        </div>
+        <p class="hero-bg-subcopy">We build brands through design, content, technology and digital marketing.</p>
+        <span class="hero-bg-pillars">CRAFTING &nbsp; IDENTITIES</span>
       </div>
 
       <!-- Dedicated Full-Hero 3D WebGL Stage (Globe, Orbital Rings, Horizon Flare & Silk Waves) -->
@@ -59,10 +57,9 @@
 
           <nav class="nav-links" aria-label="Primary Navigation">
             <a href="#top" class="is-active">Home</a>
-            <a href="#about">About</a>
+            <a href="about.html">About</a>
             <a href="#services">Services</a>
             <a href="#work">Our Work</a>
-            <a href="#process">Insights</a>
             <a href="#contact">Contact</a>
           </nav>
 
@@ -82,10 +79,9 @@
 
         <div class="mobile-nav" id="mobileNav" hidden>
           <a href="#top">Home</a>
-          <a href="#about">About</a>
+          <a href="about.html">About</a>
           <a href="#services">Services</a>
           <a href="#work">Our Work</a>
-          <a href="#process">Insights</a>
           <a href="#contact">Contact</a>
           <a href="#contact" class="mobile-nav-cta">Let&rsquo;s Grow &rarr;</a>
         </div>
@@ -94,23 +90,13 @@
       <!-- Middle Spacer: Dedicated Unobstructed Zone for Floating 3D Earth & Orbital Rings -->
       <div class="hero-orbital-spacer" id="heroOrbitSpacer" aria-hidden="true"></div>
 
-      <!-- Lower-Center Lockup: Sits Directly Beneath Illuminated Horizon Line -->
+      <!-- Lower-Center Lockup: Sits Directly Beneath 3D Earth -->
       <div class="hero-orbital-lockup" id="heroLockup">
         <h1 id="hero-title" class="sr-only">KIRDAAR — Crafting Identities</h1>
 
-        <p class="hero-orbital-subcopy hero-anim hero-anim--4">
-          We build brands through design, content, technology and digital marketing.
-        </p>
-
         <div class="hero-orbital-cta-wrap hero-anim hero-anim--5">
-          <a href="#expertise" class="btn-hero-services">Explore Our Services</a>
+          <a href="#our-expertise" class="btn-hero-services">Explore Our Services</a>
         </div>
-
-        <a href="#growth-gap" class="hero-scroll-orb hero-anim hero-anim--5" aria-label="Scroll to The Growth Gap section">
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-            <path d="M7 2.25V11.5M7 11.5L3.25 7.75M7 11.5L10.75 7.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
       </div>
     </section>
 
@@ -418,59 +404,78 @@
       </div>
     </section>
 
-    <!-- HOW WE WORK · From First Call to Launch (Obsidian Forest #022019) -->
-    <section id="how-we-work" class="section-dark launch-section" aria-labelledby="launchTitle">
-      <div class="launch-container">
-        <div class="launch-grid">
-          <div class="launch-left">
-            <p class="launch-eyebrow">HOW WE WORK</p>
-            <h2 id="launchTitle" class="launch-heading">
-              From first call<br />
-              <em>to launch.</em>
-            </h2>
-            <div class="launch-media">
-              <img src="assets/stationery-craft.jpg" alt="Kirdaar strategy brief and design sketches" loading="lazy" />
+    <!-- GROWTH CALCULATOR · Interactive Ad Budget Estimator (Warm Alabaster #FAF8F3) -->
+    <section id="growth-calculator" class="section-dark calc-section calc-section--dark" aria-labelledby="calcTitle">
+      <div class="calc-container">
+        <div class="calc-grid">
+          <div class="calc-left">
+            <div class="calc-eyebrow">
+              <span class="calc-hairline" aria-hidden="true"></span>
+              <span class="calc-eyebrow-text">GROWTH CALCULATOR</span>
             </div>
+
+            <h2 id="calcTitle" class="calc-heading">
+              What could your<br />
+              <em>ad budget deliver?</em>
+            </h2>
+
+            <p class="calc-subtitle">
+              Adjust the numbers to estimate your monthly sales.
+            </p>
+
+            <div class="calc-sliders">
+              <div class="calc-field">
+                <div class="calc-label-row">
+                  <label for="calcSpend">Monthly ad spend</label>
+                  <span class="calc-value" id="calcSpendVal">&#8377;30,000</span>
+                </div>
+                <input id="calcSpend" class="calc-range" type="range" min="5000" max="200000" step="5000" value="30000" />
+              </div>
+
+              <div class="calc-field">
+                <div class="calc-label-row">
+                  <label for="calcCpl">Cost per lead</label>
+                  <span class="calc-value" id="calcCplVal">&#8377;300</span>
+                </div>
+                <input id="calcCpl" class="calc-range" type="range" min="50" max="2000" step="50" value="300" />
+              </div>
+
+              <div class="calc-field">
+                <div class="calc-label-row">
+                  <label for="calcRate">Lead-to-sale rate</label>
+                  <span class="calc-value" id="calcRateVal">10%</span>
+                </div>
+                <input id="calcRate" class="calc-range" type="range" min="1" max="50" step="1" value="10" />
+              </div>
+            </div>
+
+            <button type="button" class="calc-reset" id="calcReset">Reset example</button>
           </div>
 
-          <div class="launch-right">
-            <div class="launch-steps">
-              <article class="launch-step">
-                <span class="launch-num">01</span>
-                <div>
-                  <h3 class="launch-step-title">Set the brief</h3>
-                  <p class="launch-step-desc">We agree on your audience, goals and budget.</p>
-                </div>
-              </article>
-
-              <article class="launch-step">
-                <span class="launch-num">02</span>
-                <div>
-                  <h3 class="launch-step-title">Map out the plan</h3>
-                  <p class="launch-step-desc">You get a channel strategy, timeline and clear measures of success.</p>
-                </div>
-              </article>
-
-              <article class="launch-step">
-                <span class="launch-num">03</span>
-                <div>
-                  <h3 class="launch-step-title">Create and review</h3>
-                  <p class="launch-step-desc">You review the designs, content and website before anything goes live.</p>
-                </div>
-              </article>
-
-              <article class="launch-step launch-step--last">
-                <span class="launch-num">04</span>
-                <div>
-                  <h3 class="launch-step-title">Launch and improve</h3>
-                  <p class="launch-step-desc">We share what worked, what changed and what we&rsquo;ll test next.</p>
-                </div>
-              </article>
+          <div class="calc-card">
+            <div class="calc-card-top">
+              <p class="calc-card-eyebrow">MONTHLY ESTIMATE</p>
+              <div class="calc-big-num" id="calcCustomers">10</div>
+              <p class="calc-big-label">Paying customers</p>
             </div>
 
-            <div class="launch-cta-wrap">
-              <a href="#top" class="btn-launch">Book a call &#8599;</a>
+            <div class="calc-card-divider" aria-hidden="true"></div>
+
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <div class="calc-metric-val" id="calcLeads">100</div>
+                <div class="calc-metric-label">Leads</div>
+              </div>
+              <div class="calc-metric-sep" aria-hidden="true"></div>
+              <div class="calc-metric">
+                <div class="calc-metric-val" id="calcCac">&#8377;3,000</div>
+                <div class="calc-metric-label">Ad spend per customer</div>
+              </div>
             </div>
+
+            <p class="calc-disclaimer">Based on your inputs. Actual results may vary.</p>
+
+            <a href="#get-in-touch" class="btn-calc-cta">Get My Growth Plan</a>
           </div>
         </div>
       </div>
@@ -739,5 +744,6 @@
   <script src="vendor/ScrollTrigger.min.js"></script>
   <script src="hero-3d.js"></script>
   <script src="script.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
